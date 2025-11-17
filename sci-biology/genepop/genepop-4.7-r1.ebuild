@@ -11,7 +11,6 @@ SRC_URI="https://kimura.univ-montp2.fr/%7Erousset/GenepopV4.tar.gz -> ${P}.tar.g
 
 LICENSE="CeCILL-2"
 SLOT="0"
-IUSE=""
 KEYWORDS="~amd64 ~x86"
 
 S="${WORKDIR}"
